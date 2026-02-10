@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talking Stage Green Flags</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+        <!-- Landing Section -->
+        <section id="landing" class="screen active">
+            <div class="content fade-in">
+                <h1 class="hero-text">This could’ve been another “hey wsg” but I like to put some effort. So here we
+                    are.</h1>
+                <p class="sub-text">Scroll if you enjoy humour, curiosity, and men who actually listen.</p>
+                <button id="start-btn" class="primary-btn">keep scrolling qt</button>
+            </div>
+        </section>
+
+        <!-- Intro Section -->
+        <section id="intro" class="screen hidden">
+            <div class="content">
+                <h2 class="section-title">So… why a whole fucking website?</h2>
+                <p class="intro-text">hear me out, you’re probably tired of usual “hey” and “wsg.”<br>lowk same.</p>
+                <p class="intro-text">and tbh this felt more fun — and honest with less small talk and more context.</p>
+                <p class="intro-text">think of it as a personality preview
+                    before we decide if we vibe.</p>
+                <button id="intro-next-btn" class="secondary-btn">scroll if curious</button>
+            </div>
+        </section>
+
+        <!-- Green Flags Section -->
+        <section id="green-flags" class="screen hidden">
+            <h2 class="section-title">Things people seem to appreciate</h2>
+            <p class="subtitle">(Tap to reveal context 🃏)</p>
+
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass">
+                        </div>
+                        <div class="flip-card-back glass">
+                            <p>actually listens (rare, I know)</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass">
+                        </div>
+                        <div class="flip-card-back glass">
+                            <p>no awkward Q&A energy</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass">
+                        </div>
+                        <div class="flip-card-back glass">
+                            <p>shows interest without overdoing it</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass">
+                        </div>
+                        <div class="flip-card-back glass">
+                            <p>remembers tiny details mentioned once</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass">
+                        </div>
+                        <div class="flip-card-back glass">
+                            <p>plans side quests just for fun</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 6 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass">
+                        </div>
+                        <div class="flip-card-back glass">
+                            <p>communicates directly, zero drama</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button id="green-flags-next-btn" class="primary-btn">still with me?</button>
+        </section>
+
+        <!-- Red Flags Section -->
+        <section id="red-flags" class="screen hidden">
+            <h2 class="section-title">Some red flags<br>(even I'm not perfect lol)</h2>
+            <p class="subtitle">(Again, tap to see the damage 🚩)</p>
+
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass" style="border-color: var(--primary);">
+                        </div>
+                        <div class="flip-card-back glass" style="border-color: var(--primary);">
+                            <p>overthinks quietly</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass" style="border-color: var(--primary);">
+                        </div>
+                        <div class="flip-card-back glass" style="border-color: var(--primary);">
+                            <p>sarcasm is a love language</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass" style="border-color: var(--primary);">
+                        </div>
+                        <div class="flip-card-back glass" style="border-color: var(--primary);">
+                            <p>needs alone time to reset</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass" style="border-color: var(--primary);">
+                        </div>
+                        <div class="flip-card-back glass" style="border-color: var(--primary);">
+                            <p>disappears into niche interests (temporarily)</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front glass" style="border-color: var(--primary);">
+                        </div>
+                        <div class="flip-card-back glass" style="border-color: var(--primary);">
+                            <p>mildy chaotic creativity</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button id="red-flags-next-btn" class="primary-btn">fair enough</button>
+        </section>
+
+
+        <!-- HG's Impressions Section -->
+        <section id="hg-impressions" class="screen hidden">
+            <h2 class="section-title">my HG's impression on why i can be a great fit</h2>
+
+            <div class="flags-container">
+                <div class="flags-column" style="border-color: var(--accent-gold);">
+                    <ul class="flag-list">
+                        <li>has opinions, listens anyway. 🗣️</li>
+                        <li>emotionally safe, mentally chaotic. 🎢</li>
+                        <li>doesn’t make things awkward. 😶</li>
+                        <li>Would definitely suggest a spontaneous plan. 🥂</li>
+                    </ul>
+                </div>
+            </div>
+            <button id="hg-next-btn" class="primary-btn">you can count on her</button>
+        </section>
+
+        <!-- Nerdy Interests Section -->
+        <section id="interests" class="screen hidden">
+            <h2 class="section-title">Current fixations</h2>
+            <p class="subtitle">A peek into the rabbit holes I live in.</p>
+
+            <div class="interests-grid">
+                <div class="interest-card glass">
+                    <span class="emoji">🏎️</span>
+                    <h4>F1 Narratives</h4>
+                    <p>emotionally invested for no good reason.</p>
+                </div>
+                <div class="interest-card glass">
+                    <span class="emoji">🎨</span>
+                    <h4>Pretty over practical</h4>
+                    <p>aesthetics usually win.</p>
+                </div>
+                <div class="interest-card glass">
+                    <span class="emoji">👽</span>
+                    <h4>Conspiracies</h4>
+                    <p>Spiraling for entertainment, not belief.</p>
+                </div>
+                <div class="interest-card glass">
+                    <span class="emoji">🧠</span>
+                    <h4>Psychology</h4>
+                    <p>Reading to understand people (and myself).</p>
+                </div>
+                <div class="interest-card glass">
+                    <span class="emoji">📖</span>
+                    <h4>Pop Culture Deep Dives</h4>
+                    <p>overanalyzing movies, music, and memes.</p>
+                </div>
+                <div class="interest-card glass">
+                    <span class="emoji">🌙</span>
+                    <h4>3AM Conversations</h4>
+                    <p>late nights make people honest.</p>
+                </div>
+            </div>
+            <button id="interests-next-btn" class="secondary-btn">Okay, you're interesting.</button>
+        </section>
+
+        <!-- Date Booking Section -->
+        <section id="date-booking" class="screen hidden">
+            <h2 class="section-title">Curious enough to continue?</h2>
+            <p class="subtitle">Pick a vibe 🌷 (no pressure, just instincts)</p>
+            <div class="date-options">
+                <button class="date-card" data-date="Museum Date">
+                    <span class="icon">🏛️</span>
+                    <h3>The Intellectual Stroll</h3>
+                    <p>Museums. looking at art and pretending we know what it means.</p>
+                </button>
+                <button class="date-card" data-date="Art Gallery">
+                    <span class="icon">🎨</span>
+                    <h3>The Aesthetic Flex</h3>
+                    <p>Art gallery. we both look good, conversations do too.</p>
+                </button>
+                <button class="date-card" data-date="Movie Date">
+                    <span class="icon">🍿</span>
+                    <h3>The Classic</h3>
+                    <p>a good movie and the inevitable post-movie discussion.</p>
+                </button>
+                <button class="date-card wildcard" data-date="Wildcard">
+                    <span class="icon">🃏</span>
+                    <h3>The Wildcard</h3>
+                    <p>surprise me. I trust your taste.</p>
+                </button>
+            </div>
+        </section>
+
+        <!-- Final Screen -->
+        <section id="final-screen" class="screen hidden">
+            <div class="content pop-in">
+                <span class="big-emoji">🥂</span>
+                <h1>This feels intentional.</h1>
+                <p id="confirmation-text">You picked <strong>The Classic</strong>.</p>
+                <div id="wildcard-input-container" class="hidden">
+                    <p>Oh, bold choice. What's the plan?</p>
+                    <input type="text" id="wildcard-input" placeholder="Type your idea here..." />
+                    <button id="submit-wildcard" class="small-btn">Lock it in</button>
+                </div>
+                <p class="small-print">Screenshot this — we’ll pretend it’s official.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
